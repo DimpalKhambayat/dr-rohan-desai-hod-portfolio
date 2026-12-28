@@ -25,7 +25,7 @@ export function Header() {
         {/* Zone 1: Single text element wordmark */}
         <Link
           to="/"
-          className="font-serif text-xl font-semibold tracking-tight text-[#172B4D] hover:text-[#1F3861] transition-colors whitespace-nowrap shrink-0"
+          className="font-sans text-lg font-bold tracking-tight text-[#172B4D] hover:text-[#2457C5] transition-colors whitespace-nowrap shrink-0"
         >
           {PROFILE.name}
         </Link>

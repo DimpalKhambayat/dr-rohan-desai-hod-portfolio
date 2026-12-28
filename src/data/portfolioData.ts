@@ -1,5 +1,5 @@
 export const ASSETS = {
-  portrait: '/assets/aistudio/file_000000007fcc9211843b7673fe3d1d7e_cacef1fa.png',
+  portrait: '/assets/images/dr-rohan-desai-portrait.jpg',
   campusHall: '/src/assets/images/asterion_campus_hall_1798354831466.jpg',
   aiLab: '/src/assets/images/research_ai_lab_1798354831428.jpg',
   workshop: '/src/assets/images/department_workshop_seminar_1798354832274.jpg',
@@ -663,8 +663,6 @@ export const ACHIEVEMENTS_AND_PROJECTS: ProjectItem[] = [
 ];
 
 export const FOOTER_LINKS = {
-  developerName: 'Dimpal Khambayat',
-  developerPortfolio: 'https://dimpalkhambayat.github.io/dimpal-portfolio-website/',
-  incubationName: 'DYPCOEI Incubation Centre',
-  incubationUrl: 'https://dypcoeiincubationcentre.com/',
+  creditText: 'Designed by Incubation Center, DYPCOEI',
+  creditUrl: 'https://dypcoeiincubationcentre.com/',
 };

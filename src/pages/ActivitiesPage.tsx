@@ -45,8 +45,8 @@ export function ActivitiesPage() {
                   className="w-full aspect-[4/3] object-cover"
                 />
               </div>
-              <figcaption className="mt-3 text-xs font-serif italic text-[#526075]">
-                Fig. 3 — Hands-on technical workshop and faculty-led coding clinic (illustrative).
+              <figcaption className="mt-3 text-xs text-[#526075]">
+                Fig. 03 &middot; Hands-on technical workshop and faculty-led coding clinic (illustrative).
               </figcaption>
             </figure>
 
@@ -59,8 +59,8 @@ export function ActivitiesPage() {
                   className="w-full aspect-[4/3] object-cover"
                 />
               </div>
-              <figcaption className="mt-3 text-xs font-serif italic text-[#526075]">
-                Fig. 4 — Open-floor capstone review and peer feedback showcase (illustrative).
+              <figcaption className="mt-3 text-xs text-[#526075]">
+                Fig. 04 &middot; Open-floor capstone review and peer feedback showcase (illustrative).
               </figcaption>
             </figure>
           </div>

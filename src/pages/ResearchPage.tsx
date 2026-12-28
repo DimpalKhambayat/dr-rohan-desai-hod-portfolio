@@ -65,8 +65,8 @@ export function ResearchPage() {
                   className="w-full aspect-[4/3] object-cover"
                 />
               </div>
-              <figcaption className="mt-2.5 text-xs font-serif italic text-[#526075]">
-                Fig. 2 — Illustrative computing research laboratory workspace.
+              <figcaption className="mt-2.5 text-xs text-[#526075]">
+                Fig. 02 &middot; Illustrative computing research laboratory workspace.
               </figcaption>
             </figure>
           </div>
